@@ -1,0 +1,5 @@
+.venv/
+data_raw/
+results/database.db
+results/sparse/
+__pycache__/

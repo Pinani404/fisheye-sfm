@@ -1,0 +1,23 @@
+{
+  "images_input": 40,
+  "images_registered": 40,
+  "points3D": 1544,
+  "mean_track_length": 12.231865284974093,
+  "mean_reprojection_error_px": 0.44036853884495264,
+  "camera_model": "OPENCV_FISHEYE",
+  "camera_params": [
+    190.9784772,
+    190.9733071,
+    254.9317061,
+    256.8974429,
+    0.003482389402,
+    0.0007150348452,
+    -0.002053236142,
+    0.0002029367359
+  ],
+  "gt_frames_compared": 40,
+  "gt_path_length_m": 14.456601166450806,
+  "ate_rmse_m_sim3": 0.002864885682914663,
+  "ate_max_m_sim3": 0.0059173561007875965,
+  "sim3_scale": 0.19446495536217434
+}
