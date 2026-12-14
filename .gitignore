@@ -3,3 +3,5 @@ data_raw/
 results/database.db
 results/sparse/
 __pycache__/
+results_stereo/database.db
+results_stereo/sparse/

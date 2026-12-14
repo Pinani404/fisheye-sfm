@@ -1,0 +1,51 @@
+{
+  "images_input": 80,
+  "images_registered": 80,
+  "stereo_pairs_compared": 40,
+  "points3D": 2220,
+  "mean_reprojection_error_px": 0.4987372325275952,
+  "cam0_ate_rmse_m_sim3": 0.0025127109502129943,
+  "sim3_scale_from_mocap": 0.19444713346237225,
+  "calibrated": {
+    "baseline_m": 0.10108726432764312,
+    "t_c1_c0_m": [
+      -0.10106110275180535,
+      -0.0019764575873431013,
+      -0.0011756424802046581
+    ],
+    "rotation_angle_deg": 2.6885925814308136,
+    "rpy_deg": [
+      2.6879001617660285,
+      -0.03976522281676291,
+      0.04536038259168755
+    ]
+  },
+  "estimated_mean": {
+    "baseline_m": 0.10135253627464949,
+    "t_c1_c0_m": [
+      -0.10129762693683245,
+      -0.0031821068724521622,
+      -0.0010007907487343958
+    ],
+    "rotation_angle_deg": 2.709254674315148,
+    "rpy_deg": [
+      2.7087366494417875,
+      -0.041755433783816485,
+      0.03164154627139079
+    ]
+  },
+  "mean_pose_error": {
+    "rotation_deg": 0.025018391126330572,
+    "t_direction_deg": 0.6862456894599378,
+    "baseline_mm": 0.2652719470063736,
+    "translation_mm": 1.2410104821414156
+  },
+  "per_frame": {
+    "rotation_err_deg_median": 0.04406183349811291,
+    "rotation_err_deg_max": 0.23930976542809151,
+    "t_direction_err_deg_median": 0.9635847710962646,
+    "t_direction_err_deg_max": 3.788523224941201,
+    "baseline_m_median": 0.10146977414341221,
+    "baseline_m_std": 0.001302330404720956
+  }
+}
